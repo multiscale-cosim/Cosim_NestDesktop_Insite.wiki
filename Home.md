@@ -1,5 +1,4 @@
-## Multiscale co-simulation
-
+Multiscale co-simulation
 
 ** Introduction text **
 
