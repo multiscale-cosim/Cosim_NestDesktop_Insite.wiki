@@ -1,6 +1,8 @@
-Welcome to the Cosim_NestDesktop_Insite wiki!
+## Multiscale co-simulation
 
 
-## NEST Desktop
+** Introduction text **
 
-NEST Desktop is a web application for NEST Simulator.
+
+
+[NEST Desktop](https://github.com/multiscale-cosim/Cosim_NestDesktop_Insite/wiki/NEST-Desktop)
