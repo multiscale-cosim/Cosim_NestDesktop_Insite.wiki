@@ -5,7 +5,7 @@
 
 ### Steps in NEST Desktop
 
-1. Open NEST Desktop
+1. Open NEST Desktop (By default, it runs on port `http://localhost:54286`).
 2. Import project `CoSim_Brunel_alpha` from `usecases` on github repository.
 3. Click simulate to submit generated script to backend.
 
